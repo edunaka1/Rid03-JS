@@ -1,0 +1,217 @@
+html{
+    width: 80rem;
+    height: 52rem;
+    background-color: rgba(245, 249, 255, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+body{
+    width: 80rem;
+    height: 52rem;
+    background-color: rgba(245, 249, 255, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    background: linear-gradient(180deg, rgb(83, 88, 95) 0%, rgb(50, 94, 164) 100%);
+    margin: 0;
+}
+.main{
+    background-color: rgba(255, 255, 255, 1);
+    margin: 1.5rem 2rem 1.5rem 2rem;
+    width: 40.625rem;
+    height: 36.5rem;
+    font-family: "Rubik", sans-serif;;
+    border-radius: 0.5rem;
+    box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.25);
+    display: grid;
+}
+
+h1{
+    width: 20.75rem;
+    height: 2.938rem;
+    rotate: -0px;
+    font-weight: 37.5rem;
+    font: 2.5rem;
+    color: rgba(17,23,94,1);
+    margin-left: 1.875rem;
+}
+
+.input-tarefas{
+    display: flex;
+    width: 36.625rem;
+    height: 3.125rem;
+    opacity: 0.8;
+ 
+}
+input{
+    border: 0.063rem solid rgba(238,238,238,1);
+     height: 3.125rem;
+    font-family: inherit;
+    font-weight: 400;
+    font-size: 1rem;
+    color: rgba(177,186,203,1);
+    opacity: 0.8;
+    border-radius: 8px;
+    padding-left: 1.25rem;
+    margin: 0.1rem 1.5rem 2.1rem 1rem;
+  
+}
+     
+#botao{
+    width: 2.813rem;
+    height: 2.813rem;
+    border-radius: 0.25rem;
+    border: 0.063rem ;
+    background-color: rgba(45, 112, 253, 1);
+    cursor: pointer;
+    margin-top: 0.33rem;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 400;
+    font-size: 1.125rem;
+    justify-content: end;
+  
+    &:hover{
+        background-color: rgb(14, 76, 220);
+    }
+
+}
+
+
+.form-tarefas{
+   
+   display: flex;
+   align-items: center;
+   
+   height: 3.125rem;
+   margin: 1rem;
+   }
+.cards{
+    width: 36.625rem;
+    height: 23.313rem;
+    margin-top: 29rem;
+    border-radius: 0.5rem;
+    display: flex;
+    padding: 0.5rem 0.5rem 0.5rem 0.5rem;
+    flex-direction: column;
+   position: absolute; 
+   
+   
+}
+.task-details{
+    width: 36.625rem;
+    height: 6.438rem;
+    margin: 0rem 2rem 1.5rem 2rem;
+    border: 0.063rem solid rgba(238,238,238,1);
+    border-radius: 1rem;
+   margin-left: 0.625rem;
+    align-items: center;
+    justify-content: center;
+  padding-bottom:0.5rem ;
+    display: flex;
+   
+}
+label{
+    font-family: inherit;
+    width: 24.563rem;
+    height: 1.125rem;
+    font-weight: 500;
+    font-size: 1rem;
+    color: rgba(0,23,71,1);
+    margin-top: -2.188rem;
+  text-align: center;
+}
+
+.task-details >p{
+    width: 4.188rem;
+    height: 1.313rem;
+    border-radius: 1rem;
+    font-size: 0.875rem;
+    color: rgba(177,186,203,1);
+    border: 1px solid rgba(177,186,203,1);
+    text-align: center;
+    position: absolute;
+    margin-left: -25.625rem;
+    margin-top: 3.90rem;
+    opacity: 0.8;
+    padding-top: 0.2rem;
+    
+}
+.task-details >h5{
+    font-family: inherit;
+    width: 9.875rem;
+    height: 0.938rem;
+    font-size: 0.875rem;
+    color: rgba(177,186,203,1);
+    position: absolute;
+    margin-left: -9.375rem;
+    margin-top: 4.375rem;
+    font-weight: 500;
+    font-size: 0.875rem;
+    opacity: 0.8;
+
+}
+#Concluir{
+    width: 7.563rem;
+    height: 2.75rem;
+    border-radius: 0.25rem;
+    border: 1px ;
+    background-color: rgba(45, 112, 253, 1);
+    cursor: pointer;
+    margin: 0.75rem 1.5rem 0.75rem 1.5rem ;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 500;
+    font-size: 1.125rem;
+    padding-right: 1.3rem;
+    position: relative;
+    
+
+}
+hr{
+ width: 36.625rem;
+ align-items: center;
+ position: absolute;
+ margin-top: 30rem;
+ border: 0.063rem solid rgba(238,238,238,1);
+    }
+
+footer{
+    
+        width: 36.625rem;
+        height: 1.125rem;
+        position: absolute;
+        margin-top: 33rem;
+    font-size: 1.4rem;
+flex-direction: row-reverse;}
+img{
+    position: absolute;
+    width: 2rem;
+    height: 2rem;
+    margin-left: 30rem;
+    
+    
+    
+}
+
+
+@media (max-width: 480px) {
+    html, body { width: 100%; height: auto; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 1rem; background: linear-gradient(180deg, rgb(83, 88, 95) 0%, rgb(50, 94, 164) 100%); margin: 0; }
+    .main { width: 21.4375rem; max-width: 420px; margin: 0 auto; height: 62.0625rem; padding: 1rem ; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .borda-painel { width: 100%; display: flex; flex-direction: column; align-items: center; order: 1; }
+    h1 { margin: 0 auto 1rem auto; font-size: 1.6rem; text-align: center; width: 100%; order: 1; }
+    .form-tarefas { height: auto; margin: 0 auto 1rem auto; display: flex; flex-direction: column; align-items: center; width: 100%; order: 2; }
+    .input-tarefas { flex-direction: column; width: 100%; gap: 0.5rem; align-items: center; order: 2; }
+    input { width: 100%; margin: 0 auto; padding: 0.75rem 1rem; box-sizing: border-box; }
+    #botao { width: 19.563rem; height: 40.25rem; margin: 0; padding-bottom: 0.650rem; padding-top: 0.650rem; }
+    .cards { position: static; width: 100%; height: auto; margin: 5rem auto 0.5rem auto; padding: 0; display: flex; flex-direction: column; align-items: center; order: 3; }
+    .task-details { width: 90%; max-width: 350px; height: auto; margin: 2rem auto 0.75rem auto; flex-direction: column; align-items: center; padding: 0.75rem 1.1rem 2.1rem; position: relative; }
+    label { margin: 0; text-align: center; width: 100%; }
+    .task-details > h5 { position: static; margin: 0.25rem auto 0 auto; width: auto; text-align: center; }
+    #Concluir { width: 50%; margin: 0.5rem auto 0 auto; display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
+    hr { position: static; width: 20rem; margin: -2.5rem; display: block; }
+    footer { position: static; width: 100%; height: auto; margin: 1rem; }
+    img { position: absolute; width: 1.5rem; height: 1.5rem; margin: 0 0 -5.5rem;  }
+    .task-details > p { position: static; margin: 1.80rem  1rem 0.20rem -10rem; width: auto; text-align: center; }
+    #fraction-footer { display: flex; justify-content: center; align-items: center;}
+}
